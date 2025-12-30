@@ -1,7 +1,7 @@
 Summary:	Linux intelligent OCR solution
 Name:		lios
 Version:	2.8
-Release:	2
+Release:	3
 License:	GPLv3+
 Group:		Office
 URL:		https://sourceforge.net/projects/%{name}
