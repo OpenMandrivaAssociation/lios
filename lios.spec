@@ -4,7 +4,7 @@ Version:	2.8
 Release:	3
 License:	GPLv3+
 Group:		Office
-URL:		https://sourceforge.net/projects/%{name}
+URL:		https://sourceforge.net/projects/lios/
 Source0:	https://downloads.sourceforge.net/%{name}/%{name}-%{version}.tar.gz
 Patch0:		lios-2.8-openmandrivize.patch
 # (upstream) https://github.com/zendalona/lios/commit/73fc343c7929bb385ded53130d842dc5d084bfe3.patch
